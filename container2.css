@@ -1,0 +1,85 @@
+
+/* ===== END SECTION WRAPPER ===== */
+.end-section {
+  padding: 110px 20px;
+  text-align: center;
+  background: linear-gradient(to bottom, rgba(255,255,255,0.6), rgba(94,58,135,0.05));
+}
+
+/* ===== MAIN HEADING ===== */
+.end-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  color: #5e3a87;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* ===== SUB TEXT ===== */
+.end-subtext {
+  font-size: 19px;
+  color: #2f2f2f;
+  max-width: 650px;
+  margin: 0 auto 40px;
+  line-height: 1.9;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+
+  text-align: center;   /* 🔥 forces text center */
+}
+
+/* ===== IMAGE GRID (CLEAN DESIGN) ===== */
+.end-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  max-width: 1000px;
+  margin: auto;
+
+  justify-items: center;   /* 🔥 centers images inside grid cells */
+}
+
+/* ===== IMAGES ===== */
+.end-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.end-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== THANK YOU TEXT ===== */
+.end-thanks {
+  margin-top: 50px;
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: #5e3a87;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.end-section {
+  padding: 110px 20px;
+  text-align: center;
+
+  /* clearer background visibility */
+  background: rgba(255, 255, 255, 0.25);
+
+  /* adds depth so background shows through nicely */
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  border-top: 1px solid rgba(255,255,255,0.3);
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.end-heading,
+.end-thanks {
+  text-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}

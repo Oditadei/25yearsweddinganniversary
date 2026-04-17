@@ -1,0 +1,24 @@
+
+/* CONTAINER */
+.container {
+  margin: 100px auto;
+  width: 85%;
+  max-width: 1000px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* IMAGES */
+.container img {
+  width: 100%;
+  max-height: 400px;           /* nice visible height */
+  object-fit: contain;         /* 🔥 shows FULL image (no cropping) */
+  border-radius: 16px;
+
+  background: #f5f5f5;         /* fills empty space nicely */
+  padding: 10px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
